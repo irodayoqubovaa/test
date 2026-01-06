@@ -1,0 +1,120 @@
+*{
+    margin: auto;
+    padding: 0;
+}
+.container{
+    max-width: 1900px;
+    margin: 40px;
+    height: 980px;  
+ }
+.nav{
+    display: flex;
+    width: 200px;
+    height: 50px;
+    gap: 30px;
+    /* padding-top: 20px; */
+    /* background-color: blanchedalmond; */
+}
+ .t1{
+    display: flex;
+    gap: 10px;
+    width: 200px;
+ }
+ .t2{
+    display: flex;
+    gap: 10px;
+ }
+ .w{
+    display: flex;
+    gap: 50px;
+    width: 900px;
+    padding-top: 30px;
+ }
+ .d{
+    display: flex;
+    gap:500px;
+   
+ }
+ .c{
+    width: 200px;
+
+ }
+ .btn{
+    background-color: #23415D;
+    width: 150px;
+    height:40px;
+    border-radius: 20px;
+    color: white;
+}
+.photo{
+   margin-top: 50px;
+   padding-top: 70px;
+   
+}
+.text{
+  font-size: 4vw; 
+  color: #23415D;
+  padding-top: 20px;
+}
+
+.txt{
+   color: #FDB807;
+}
+p{
+   width: 500px;
+   font-size: 1vw;
+}
+.page2{
+   width: 500px;
+}
+.ter{
+   display: flex;
+   gap: 0px;
+   width: 1400px;
+   padding-top: 50px;
+   position: absolute;
+   top: 40;
+}
+.btn4{
+   width: 200px;
+   height: 50px;
+   background-color: #23415D;
+   border-radius: 20px;
+   color: white;
+}
+.text3{
+   color: #546C83;
+}
+.rew{
+   width: 526px;
+   height: 82px;
+   display: flex;
+   border: 2px solid #23415D;
+}
+.flex{
+   display: flex;
+   width: 1200px;
+   gap: 50px;
+   padding-right: 600px;
+}
+.rew2{
+   width: 526px;
+   height: 82px;
+   display: flex;
+   border: 2px solid #23415D;
+   position: absolute;
+}
+.rew3{
+    width: 526px;
+   height: 82px;
+   display: flex;
+   border: 2px solid #23415D;
+   top: ;
+}
+.page3{
+   padding-top: 700px;
+}
+.text5{
+   padding-left: 50px;
+   color: #23415D;
+}
